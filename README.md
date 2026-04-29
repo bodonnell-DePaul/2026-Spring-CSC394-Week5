@@ -1,11 +1,3 @@
----
-marp: true
-theme: default
-paginate: true
----
-
-<!-- _class: lead -->
-
 # Week 5 - CI/CD and Testing
 
 **CSC 394 - Software Projects**
@@ -15,8 +7,6 @@ DePaul University
 
 <!-- header: 'Week 5 - CI/CD and Testing' -->
 <!-- footer: 'CSC 394 - DePaul University' -->
-
-# Today's Big Idea
 
 CI/CD is the system that turns code changes into reliable software.
 
